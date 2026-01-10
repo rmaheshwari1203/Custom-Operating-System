@@ -91,5 +91,5 @@ Detailed instructions on how to compile and run the SimpleLoader will be provide
 
 Clone the repository to your local machine:
 ```bash
-git clone https://github.com/Akshat22052/Operating-System-Projects
+git clone [https://github.com/rmaheshwari1203/Custom-Operating-System](https://github.com/rmaheshwari1203/Custom-Operating-System)
 cd your-repository
